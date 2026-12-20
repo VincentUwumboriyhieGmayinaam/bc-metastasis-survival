@@ -35,3 +35,10 @@ To rebuild the manuscript: `11a_final_tables_figures.py` → `11d_references_apa
 ## Software
 
 Python 3.13 (`requirements.txt`); R 4.3.3 (survival, cmprsk, flexsurv); Node.js with the `docx` package for the manuscript build.
+
+## License
+
+- **Code** (`scripts/` and other source files): [MIT License](LICENSE).
+- **Manuscript, figures, tables and other outputs** (`outputs/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.md).
+
+Patient-level data are not included and are not covered by either license.
