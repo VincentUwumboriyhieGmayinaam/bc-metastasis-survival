@@ -42,3 +42,7 @@ Python 3.13 (`requirements.txt`); R 4.3.3 (survival, cmprsk, flexsurv); Node.js 
 - **Manuscript, figures, tables and other outputs** (`outputs/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.md).
 
 Patient-level data are not included and are not covered by either license.
+
+## Citation
+
+Citation details are in [`CITATION.cff`](CITATION.cff); GitHub shows them under **Cite this repository** on the repository page.

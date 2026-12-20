@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite them as below."
+type: software
+title: "Receptor-defined subtype and time to distant metastasis among women with stage 0–III breast cancer in Ghana: analysis code and outputs"
+abstract: >-
+  Analysis pipeline (Python and R) and outputs for a retrospective cohort study
+  of hormone-receptor/HER2-defined breast cancer subtype and time to distant
+  metastasis, with death without metastasis treated as a competing event.
+  Includes cleaning, Kaplan–Meier, competing-risks, Cox, parametric,
+  performance and sensitivity analyses, and the STROBE-aligned manuscript.
+  Patient-level data are not included.
+authors:
+  - given-names: "Vincent Uwumboriyhie"
+    family-names: "Gmayinaam"
+repository-code: "https://github.com/VincentUwumboriyhieGmayinaam/bc-metastasis-survival"
+url: "https://github.com/VincentUwumboriyhieGmayinaam/bc-metastasis-survival"
+license:
+  - MIT
+  - CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - breast cancer
+  - triple-negative breast cancer
+  - HER2
+  - metastasis
+  - survival analysis
+  - competing risks
+  - Ghana
+  - sub-Saharan Africa
