@@ -1,0 +1,17 @@
+step,check,result,decision,reason
+4.1,stage: events per level,"0: 3, I: 2, II: 23, III: 195","Merged into ['0-II', 'III']","Stages 0 and I have < 10 events; merging 0-I still gives 5, so it joins II. Stage III alone holds 87% of events"
+4.1,node_cat: events per level,"N0: 0, N1: 46, N2: 102, N3: 75","Merged into ['N0-1', 'N2', 'N3']",N0 has ZERO events: as its own level the Cox HR is infinite
+4.1,histology: events per level,IDC: 192; ILC: 9; In situ: 4; Other invasive: 18,IDC vs Non-IDC,"['ILC', 'In situ'] have < 10 events; nominal levels are pooled into one clinically coherent group"
+4.1,subtype: events per level,HR+/HER2-: 45; HER2+: 65; Triple negative: 113,Keep as is,All levels >= 10
+4.1,ethnicity: events per level,Akan: 96; Ewe: 35; Ga/Adangbe: 55; Other: 37,Keep as is,All levels >= 10
+4.2,Redundancy subtype <-> grade,Cramer's V = 0.96,Keep subtype; drop grade,Near-identical information; keeping the variable defined by the study question or by the staging system
+4.2,Redundancy subtype <-> brca1,Cramer's V = 0.94,Keep subtype; drop brca1,Near-identical information; keeping the variable defined by the study question or by the staging system
+4.2,Redundancy stage_grp <-> tumor_size_mm,Cramer's V = 1.00,Keep stage_grp; drop tumor_size_mm,Near-identical information; keeping the variable defined by the study question or by the staging system
+4.2,Redundancy grade <-> brca1,Cramer's V = 0.93,Both dropped,Both are near-copies of subtype
+4.2,Moderate associations (0.3 <= V < 0.9),subtype-stage_grp: 0.33; age_over50-postmenopausal: 0.68; stage_grp-node_grp: 0.57; stage_grp-grade: 0.32; node_grp-tumor_size_mm: 0.40,Keep both; check VIF,"Associated but not redundant (confounding, not duplication)"
+4.3,VIF (threshold 5),age: 2.37; postmenopausal: 2.30; subtype_HER2+: 1.34; subtype_Triple negative: 1.51; ethnicity_Ewe: 1.27; ethnicity_Ga/Adangbe: 1.29; ethnicity_Other: 1.31; stage_grp_III: 1.82; node_grp_N2: 1.43; node_grp_N3: 1.52; histology_grp_Non-IDC: 1.10,No removal needed,All VIF below threshold
+4.3,age <-> postmenopausal,point-biserial r = 0.74; 0 premenopausal patients aged > 50 (menopause is nested in age),Use age (continuous) as the main term; menopause only in a sensitivity model,Age carries menopause information plus more; avoids splitting one effect across two terms
+4.4,EPV for M1_crude,223 events / 2 parameters = 111.5,Adequate,Rule EPV >= 10; the data can hold up to 22 parameters
+4.4,EPV for M2_age_adjusted,223 events / 3 parameters = 74.3,Adequate,Rule EPV >= 10; the data can hold up to 22 parameters
+4.4,EPV for M3_fully_adjusted,223 events / 10 parameters = 22.3,Adequate,Rule EPV >= 10; the data can hold up to 22 parameters
+4.5,Are stage and nodes confounders or mediators?,"Subtype is strongly associated with stage (Table 1, p < 0.001)","Report M2 (total effect, not adjusted for stage/nodes) AND M3 (adjusted)","Tumour biology (subtype) can cause larger, node-positive tumours at diagnosis; adjusting for stage may remove part of the subtype effect (over-adjustment)"

@@ -1,0 +1,31 @@
+check,n_affected,result,detail,proposed_stage2_action
+Dataset dimensions,558,PASS,558 rows x 22 columns,
+Missing patient ID,40,FLAG,"Rows 518-557 have no ID (IDs 1-518 are complete and sequential; the ID-less block is ages 71-97, looks appended)",Assign new IDs 519-558 after confirming these are distinct patients
+Duplicate rows (all columns),0,PASS,No exact duplicates,
+Identical rows apart from ID,18,FLAG,"Same values on all 21 variables but different IDs. Plausible with coarse categorical data, but cannot be ruled out as double entry",Keep (distinct IDs); run a sensitivity analysis excluding one of each pair
+Constant column 'start',1,FLAG,start = 0 for every row; carries no information,Drop (or keep as counting-process entry time = 0)
+Non-positive follow-up time,0,PASS,fuptime range 6-60 months,
+Follow-up truncated at 60 months,244,FLAG,244 rows at exactly 60 months (administrative cut-off). 117 of them are recorded as events AT 60 months,Confirm whether events at month 60 are real or administratively censored
+Primary outcome: metastasis events,281,PASS,281 metastasis events / 277 censored (50% event rate),
+Metastasis vs competing-risk coding,40,FLAG,"competingr codes 40 metastatic patients as 'death due to other diseases'. If they died before metastasis they are competing events, not metastasis events",Primary: metastasis variable. Sensitivity: treat these as competing events (Aalen-Johansen)
+Secondary variables disagree: status vs competingr,8,FLAG,status=Death/competingr=Censored: n=5; status=Survival/competingr=Event: n=1; status=Survival/competingr=death due to other diseases: n=2,Not the primary outcome; keep status as a descriptive variable only
+Age < 18 years,2,FLAG,"Ages [13, 15]; breast cancer is very rare under 18",Verify against source records; keep if confirmed
+Age >= 95 (possible top-coding),5,FLAG,5 patients are exactly 97,Verify; keep if plausible
+agecat consistent with age,0,PASS,agecat is derived correctly from age,Drop agecat (re-derive if needed)
+Premenopausal aged > 50,0,PASS,,
+Stage 0 recorded with metastasis,3,FLAG,Stage 0 (in situ) cannot be metastatic at diagnosis,Likely means metastasis developed during follow-up: confirm meaning of 'metastasis'
+Stage 4 recorded with 'No spread',2,FLAG,Stage IV is metastatic by definition,Verify against source
+In-situ histology (DCIS/LCIS) with metastasis,6,FLAG,Pure in-situ disease does not metastasise,Verify against source
+In-situ histology with stage > 0,32,FLAG,DCIS/LCIS should be stage 0 unless an invasive component exists,Verify against source; may be mixed lesions
+msubtype inconsistent with ER/PR/HER2,7,FAIL,Recorded subtype disagrees with the receptor values: Luminal-B -> receptors say HR+/HER2-: n=1; Triple negative -> receptors say HR+/HER2+: n=1; Triple negative -> receptors say HR+/HER2-: n=4; Triple negative -> receptors say HR-/HER2+: n=1,Re-derive the subtype from ER/PR/HER2 (ASCO/CAP surrogate definitions)
+Mislabelled category 'Her2 Negative',18,FAIL,All 18 are ER-/PR-; 7 are actually HER2-POSITIVE (HER2-enriched) and 11 are triple negative. The label is wrong,Re-derive from receptors
+Inconsistent grade labels,179,FLAG,'Grade1' vs 'Grade 2'/'Grade 3',Recode to an ordinal 1/2/3
+Typo in tumour size category,155,FLAG,'201-50 mm' should be '21-50 mm',Recode and order the categories
+Misspelling 'Braca',240,FLAG,'Braca 1' should be 'BRCA1',Recode to BRCA1 yes/no
+Rare category in typeofbc,2,FLAG,'TCB' n=2 (meaning unclear); LCIS n=8,Collapse to IDC / ILC / Other invasive / In situ
+Perfect aliasing: msubtype <-> grade,558,FAIL,Every level of msubtype maps onto exactly one level of grade: grade adds no information beyond msubtype,Never put msubtype and grade in the same model
+Perfect aliasing: stage <-> tumorsize,558,FAIL,Every level of stage maps onto exactly one level of tumorsize: tumorsize adds no information beyond stage,Never put stage and tumorsize in the same model
+Perfect aliasing: BRCA1 <-> triple negative (recorded subtype),558,FAIL,BRCA1 traces in 240/240 recorded TNBC and 0 of all others. Biologically implausible (BRCA1 is in ~10-20% of TNBC),Exclude genetics from models; query how it was recorded
+Stage IV at baseline (already metastatic),60,FAIL,"60 patients are stage IV, i.e. metastatic at diagnosis (58 recorded as metastasis). They are not at risk of a NEW metastasis, so they inflate event counts",Exclude from the primary analysis; include in a sensitivity analysis
+Post-outcome variable 'status' (death),558,FLAG,status=Death almost coincides with metastasis (278/281); death happens after metastasis,Never use status as a predictor
+"Unclear timing: 'recurrent', 'hospitalization'",558,FLAG,If recorded after diagnosis they may be consequences of metastasis (reverse causation),Exclude from models unless confirmed to be baseline variables

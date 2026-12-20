@@ -1,0 +1,30 @@
+variable,dtype,values,description
+age,int64,13-97,"Age at diagnosis, years"
+recurrent,int64,"0, 1",1 = recurrence (timing unclear; not a baseline predictor)
+subtype_recorded,object,"Her2 Negative, Luminal-A, Luminal-B, Triple negative",Original msubtype (not used; inconsistent)
+grade,int64,"1, 2, 3",Histological grade 1-3 (fully determined by recorded subtype)
+stage,int64,"0, 1, 2, 3, 4",Stage at diagnosis 0-4
+ethnicity,category,"Akan, Ewe, Ga/Adangbe, Other","Akan (ref), Ewe, Ga/Adangbe, Other"
+hospitalization,int64,"0, 1",1 = hospitalised (timing unclear; not a baseline predictor)
+id,int64,1-558,Patient ID (519-558 newly assigned)
+flag_no_original_id,int64,"0, 1",Quality flag (1 = flagged)
+flag_identical_profile,int64,"0, 1",Quality flag (1 = flagged)
+time_months,float64,6.0-60.0,"Follow-up time, months (max 60)"
+event_metastasis,int64,"0, 1","PRIMARY outcome: 1 = metastasis, 0 = censored"
+event_cr,int64,"0, 1, 2","Competing-risk outcome: 0 censored, 1 metastasis, 2 other-cause death"
+death,int64,"0, 1",1 = died (descriptive only; post-outcome)
+er_pos,int64,"0, 1",1 = ER positive
+pr_pos,int64,"0, 1",1 = PR positive
+her2_pos,int64,"0, 1",1 = HER2 positive
+hr_pos,int64,"0, 1",1 = ER+ or PR+
+subtype4,category,"HR+/HER2+, HR+/HER2-, HR-/HER2+, Triple negative",4-group subtype (HR-/HER2+ kept separate)
+subtype,category,"HER2+, HR+/HER2-, Triple negative","EXPOSURE: HR+/HER2- (ref), HER2+, Triple negative (re-derived)"
+flag_subtype_reclassified,int64,"0, 1",Quality flag (1 = flagged)
+tumor_size_mm,category,"11-20, 21-50, 5-10, 51-60, >60",Tumour size category (fully determined by stage)
+brca1,int64,"0, 1",1 = BRCA1 traces (identical to recorded triple negative)
+histology,category,"IDC, ILC, In situ, Other invasive",IDC / ILC / Other invasive / In situ
+node_cat,int64,"0, 1, 2, 3",Lymph node category 0-3
+age_over50,int64,"0, 1",1 = age > 50
+postmenopausal,int64,"0, 1",1 = postmenopausal
+flag_age_check,int64,"0, 1",Quality flag (1 = flagged)
+flag_clinical_inconsistency,int64,"0, 1",Quality flag (1 = flagged)

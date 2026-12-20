@@ -1,0 +1,37 @@
+model,transform,term,p
+M1_crude,rank,subtype_HER2+,0.0002
+M1_crude,rank,subtype_Triple negative,0.1372
+M1_crude,rank,GLOBAL,0.0003
+M1_crude,km,subtype_HER2+,0.0014
+M1_crude,km,subtype_Triple negative,0.6013
+M1_crude,km,GLOBAL,0.0053
+M2_age_adjusted,rank,age,0.4841
+M2_age_adjusted,rank,subtype_HER2+,0.0028
+M2_age_adjusted,rank,subtype_Triple negative,0.1517
+M2_age_adjusted,rank,GLOBAL,0.0093
+M2_age_adjusted,km,age,0.0618
+M2_age_adjusted,km,subtype_HER2+,0.0089
+M2_age_adjusted,km,subtype_Triple negative,0.4056
+M2_age_adjusted,km,GLOBAL,0.0116
+M3_fully_adjusted,rank,age,0.5747
+M3_fully_adjusted,rank,ethnicity_Ewe,0.1473
+M3_fully_adjusted,rank,ethnicity_Ga/Adangbe,0.8086
+M3_fully_adjusted,rank,ethnicity_Other,0.5704
+M3_fully_adjusted,rank,histology_grp_Non-IDC,0.307
+M3_fully_adjusted,rank,node_grp_N2,0.1357
+M3_fully_adjusted,rank,node_grp_N3,0.2126
+M3_fully_adjusted,rank,stage_grp_III,0.619
+M3_fully_adjusted,rank,subtype_HER2+,0.0023
+M3_fully_adjusted,rank,subtype_Triple negative,0.0064
+M3_fully_adjusted,rank,GLOBAL,0.0062
+M3_fully_adjusted,km,age,0.0803
+M3_fully_adjusted,km,ethnicity_Ewe,0.3378
+M3_fully_adjusted,km,ethnicity_Ga/Adangbe,0.8402
+M3_fully_adjusted,km,ethnicity_Other,0.6096
+M3_fully_adjusted,km,histology_grp_Non-IDC,0.439
+M3_fully_adjusted,km,node_grp_N2,0.607
+M3_fully_adjusted,km,node_grp_N3,0.5972
+M3_fully_adjusted,km,stage_grp_III,0.0639
+M3_fully_adjusted,km,subtype_HER2+,0.0068
+M3_fully_adjusted,km,subtype_Triple negative,0.0098
+M3_fully_adjusted,km,GLOBAL,0.0113

@@ -1,0 +1,10 @@
+subtype,distribution,n_points,r_squared,slope
+HR+/HER2-,Weibull,22,0.8165,1.7548
+HR+/HER2-,Log-normal,22,0.8103,0.7353
+HR+/HER2-,Log-logistic,22,0.8163,1.778
+HER2+,Weibull,37,0.9524,2.3424
+HER2+,Log-normal,37,0.909,1.3173
+HER2+,Log-logistic,37,0.9427,2.5457
+Triple negative,Weibull,38,0.9859,3.0176
+Triple negative,Log-normal,38,0.9738,1.7211
+Triple negative,Log-logistic,38,0.9851,3.2766

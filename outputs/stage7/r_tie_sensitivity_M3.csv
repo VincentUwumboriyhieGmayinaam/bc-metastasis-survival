@@ -1,0 +1,9 @@
+"method","term","HR","lo","hi"
+"coxph ties=efron","subtypeHER2+",3.08749106123314,2.05898298925967,4.62976192757284
+"coxph ties=efron","subtypeTriple negative",2.26908849462743,1.54374332958811,3.33524524301871
+"coxph ties=breslow","subtypeHER2+",2.86456925940296,1.91715039079373,4.28018432008305
+"coxph ties=breslow","subtypeTriple negative",2.07365340511724,1.41444712396568,3.04008426451341
+"coxph ties=exact","subtypeHER2+",5.04618625435973,2.95701683308675,8.61138003300031
+"coxph ties=exact","subtypeTriple negative",3.73555700254248,2.19610415744993,6.35415495749879
+"grouped-time cloglog (monthly baseline)","subtypeHER2+",4.19554309397208,2.64089234756418,6.66539166945314
+"grouped-time cloglog (monthly baseline)","subtypeTriple negative",3.0474549746607,1.9396184376066,4.78804575298013

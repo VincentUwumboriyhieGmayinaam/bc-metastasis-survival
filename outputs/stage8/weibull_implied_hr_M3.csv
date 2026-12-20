@@ -1,0 +1,7 @@
+data,term,rho,HR,ci_low,ci_high
+right-censored,subtype_HER2+,4.4771,2.5304,1.7033,3.7592
+right-censored,subtype_Triple negative,4.4771,1.8803,1.2913,2.738
+"interval-censored (54,60]",subtype_HER2+,4.7045,2.3914,1.6025,3.5687
+"interval-censored (54,60]",subtype_Triple negative,4.7045,1.8229,1.2484,2.662
+"interval-censored (48,60]",subtype_HER2+,4.8522,2.2379,1.4822,3.379
+"interval-censored (48,60]",subtype_Triple negative,4.8522,1.7622,1.1949,2.5988

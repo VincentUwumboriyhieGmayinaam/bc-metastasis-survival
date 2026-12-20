@@ -1,0 +1,11 @@
+Estimator,Month-60 events,HER2+ HR [95% CI],Triple negative HR [95% CI]
+"Cox, Efron ties",times exact,"3.09 [2.06, 4.63]","2.27 [1.54, 3.33]"
+Grouped-time PH (cloglog),times grouped by month,"4.23 [2.66, 6.71]","3.06 [1.95, 4.81]"
+"Cox, Breslow ties (R)",times exact,2.86,2.07
+"Cox, exact (discrete) likelihood (R)ᵃ",times exact,5.05,3.74
+Weibull (PH form),right-censored,"2.53 [1.70, 3.76]","1.88 [1.29, 2.74]"
+Weibull (PH form),"interval-censored (54,60]","2.39 [1.60, 3.57]","1.82 [1.25, 2.66]"
+Weibull (PH form),"interval-censored (48,60]","2.24 [1.48, 3.38]","1.76 [1.20, 2.60]"
+Royston-Parmar (4 knots),right-censored,"3.02 [2.02, 4.52]","2.17 [1.48, 3.19]"
+Royston-Parmar (1 knots),"interval-censored (54,60]","2.56 [1.71, 3.84]","1.92 [1.31, 2.81]"
+Royston-Parmar (2 knots),"interval-censored (48,60]","2.62 [1.70, 4.05]","2.04 [1.35, 3.08]"

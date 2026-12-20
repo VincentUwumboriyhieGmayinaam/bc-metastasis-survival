@@ -1,0 +1,10 @@
+# Patient-level data are never committed (confidential clinical records)
+data/raw/*
+data/clean/*
+!data/**/.gitkeep
+outputs/stage7/dfbetas_loo.csv
+outputs/stage7/influential_patients.csv
+__pycache__/
+*.pyc
+.venv/
+~$*.docx

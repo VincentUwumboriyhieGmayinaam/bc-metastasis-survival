@@ -1,0 +1,7 @@
+model,term,HR_discrete,ci_low,ci_high,p,HR_cox_efron
+M1_crude,subtype_HER2+,5.0176,3.3634,7.4854,0.0,4.8672
+M1_crude,subtype_Triple negative,5.9117,4.1329,8.4562,0.0,5.6242
+M2_age_adjusted,subtype_HER2+,5.5174,3.6746,8.2844,0.0,5.263
+M2_age_adjusted,subtype_Triple negative,6.9949,4.8187,10.1539,0.0,6.4928
+M3_fully_adjusted,subtype_HER2+,4.2272,2.6611,6.7149,0.0,3.0875
+M3_fully_adjusted,subtype_Triple negative,3.0625,1.9496,4.8106,0.0,2.2691

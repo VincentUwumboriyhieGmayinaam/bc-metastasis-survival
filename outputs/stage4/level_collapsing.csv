@@ -1,0 +1,13 @@
+variable,original_level,n,events,new_variable,new_level
+stage,0,31,3,stage_grp,0-II
+stage,1,101,2,stage_grp,0-II
+stage,2,155,23,stage_grp,0-II
+stage,3,211,195,stage_grp,III
+node_cat,0,84,0,node_grp,N0-1
+node_cat,1,201,46,node_grp,N0-1
+node_cat,2,129,102,node_grp,N2
+node_cat,3,84,75,node_grp,N3
+histology,IDC,370,192,histology_grp,IDC
+histology,ILC,30,9,histology_grp,Non-IDC
+histology,Other invasive,68,18,histology_grp,Non-IDC
+histology,In situ,30,4,histology_grp,Non-IDC

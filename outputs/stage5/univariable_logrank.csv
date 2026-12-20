@@ -1,0 +1,7 @@
+variable,levels,chi2,p
+stage_grp,2,247.783,0.0
+node_grp,3,164.6324,0.0
+histology_grp,2,10.9911,0.0009
+ethnicity,4,4.1445,0.2463
+age_over50,2,18.6471,0.0
+postmenopausal,2,3.6612,0.0557

@@ -1,0 +1,55 @@
+// STROBE checklist (cohort studies; von Elm et al., 2007) mapped to this manuscript.
+// Recommendations are paraphrased; "Where reported" gives section > subsection and displays.
+// "[Authors]" marks items that need information only the authors hold.
+const H = (t) => [t, "", "", ""];
+const rows = [
+  H("Title and abstract"),
+  ["Title and abstract", "1a", "Name the study design with a common term in the title or abstract", "Title option 1; Abstract, Methods (\u201cretrospective cohort study\u201d)"],
+  ["", "1b", "Give an informative, balanced summary of what was done and found", "Abstract (Background, Methods, Findings, Interpretation)"],
+  H("Introduction"),
+  ["Background/rationale", "2", "Explain the scientific background and rationale", "Introduction, paragraphs 1\u20134; Figure 1"],
+  ["Objectives", "3", "State specific objectives, including pre-specified hypotheses", "Introduction, final paragraph"],
+  H("Methods"),
+  ["Study design", "4", "Present key elements of the design early in the paper", "Materials and Methods > Study design"],
+  ["Setting", "5", "Describe the setting, locations, relevant dates, and periods of recruitment, exposure, follow-up and data collection", "Materials and Methods > Setting and data source [***Authors: site, period and visit schedule***]"],
+  ["Participants", "6a", "Give eligibility criteria, sources and methods of selection, and methods of follow-up", "Materials and Methods > Participants; Setting and data source; Figure 2"],
+  ["", "6b", "For matched studies, give matching criteria and number exposed and unexposed", "Not applicable (unmatched cohort)"],
+  ["Variables", "7", "Define outcomes, exposures, predictors, potential confounders and effect modifiers; give diagnostic criteria", "Materials and Methods > Variables; Figure 1 [***Authors: AJCC edition***]"],
+  ["Data sources/ measurement", "8", "Give sources of data and methods of assessment for each variable; describe comparability across groups", "Materials and Methods > Data sources and measurement [***Authors: receptor assays and thresholds, ascertainment of metastasis, source of cause of death***]"],
+  ["Bias", "9", "Describe efforts to address potential sources of bias", "Materials and Methods > Bias; Sensitivity analyses"],
+  ["Study size", "10", "Explain how the study size was arrived at", "Materials and Methods > Study size"],
+  ["Quantitative variables", "11", "Explain how quantitative variables were handled, and why groupings were chosen", "Materials and Methods > Quantitative variables"],
+  ["Statistical methods", "12a", "Describe all statistical methods, including those used to control for confounding", "Materials and Methods > Statistical analysis; Figure 3"],
+  ["", "12b", "Describe methods used to examine subgroups and interactions", "Statistical analysis > Competing risks and time dependence (subtype \u00d7 period interaction; no subgroup analyses)"],
+  ["", "12c", "Explain how missing data were addressed", "Statistical analysis > Missing data and loss to follow-up"],
+  ["", "12d", "If applicable, explain how loss to follow-up was addressed", "Statistical analysis > Missing data and loss to follow-up"],
+  ["", "12e", "Describe any sensitivity analyses", "Statistical analysis > Sensitivity analyses; Table 7; Figure 7; Supplementary Table S1"],
+  H("Results"),
+  ["Participants", "13a", "Report numbers of individuals at each stage of the study", "Results > Participants; Figure 2"],
+  ["", "13b", "Give reasons for non-participation at each stage", "Results > Participants; Figure 2 (stage IV exclusion)"],
+  ["", "13c", "Consider use of a flow diagram", "Figure 2"],
+  ["Descriptive data", "14a", "Give characteristics of participants and information on exposures and potential confounders", "Results > Participants; Table 1"],
+  ["", "14b", "Indicate the number of participants with missing data for each variable", "Results > Participants (no missing values); Table 1"],
+  ["", "14c", "Summarise follow-up time (e.g. average and total amount)", "Results > Occurrence of metastasis (median, IQR, person-years); Table 1"],
+  ["Outcome data", "15", "Report numbers of outcome events or summary measures over time", "Results > Occurrence of metastasis; Table 2; Figure 4"],
+  ["Main results", "16a", "Give unadjusted and adjusted estimates with precision (e.g. 95% CI); state which confounders were adjusted for and why", "Results > Hazard ratios; Table 3; Figure 5; Materials and Methods > Variables"],
+  ["", "16b", "Report category boundaries when continuous variables were categorised", "Table 1; Table 3; Materials and Methods > Quantitative variables"],
+  ["", "16c", "If relevant, translate relative risk into absolute risk for a meaningful time period", "Table 2 (cumulative incidence at 36, 48 and 59 months; RMST differences); Figure 4"],
+  ["Other analyses", "17", "Report other analyses done, e.g. subgroups, interactions and sensitivity analyses", "Results > Competing risks; Change in associations over follow-up; Model performance; Sensitivity analyses; Tables 4\u20137; Figures 6\u20137; Supplementary Table S1 and Figure S1"],
+  H("Discussion"),
+  ["Key results", "18", "Summarise key results with reference to the study objectives", "Discussion, paragraphs 1\u20132"],
+  ["Limitations", "19", "Discuss limitations, sources of potential bias or imprecision, and the direction and magnitude of any potential bias", "Discussion, final paragraph"],
+  ["Interpretation", "20", "Give a cautious overall interpretation considering objectives, limitations, multiplicity of analyses and similar studies", "Discussion, paragraphs 3\u20136; Conclusion"],
+  ["Generalisability", "21", "Discuss the generalisability (external validity) of the results", "Discussion, final paragraph"],
+  H("Other information"),
+  ["Funding", "22", "Give the source of funding and the role of the funders", "Abstract (Funding); Declarations > Role of the funding source [***Authors***]"],
+];
+const bold_rows = rows.map((r, i) => (r[1] === "" ? i : -1)).filter((i) => i >= 0);
+const indent_rows = rows.map((r, i) => (r[1] !== "" ? i : -1)).filter((i) => i >= 0);
+module.exports = {
+  number: "S2",
+  title: "STROBE Checklist for Cohort Studies, With the Location of Each Item in This Manuscript",
+  columns: ["Section and item", "No.", "Recommendation", "Where reported"],
+  rows, bold_rows, indent_rows, left_cols: [2, 3],
+  note: "Recommendations are paraphrased from the STROBE statement for cohort studies (von Elm et al., 2007). Locations refer to section headings and displays, so they remain valid when the journal repaginates the manuscript. Items marked [Authors] are addressed in the text but need details held only by the authors (bracketed placeholders in the manuscript); they must be completed before submission. STROBE = Strengthening the Reporting of Observational Studies in Epidemiology; AJCC = American Joint Committee on Cancer; IQR = interquartile range; RMST = restricted mean survival time.",
+};

@@ -1,0 +1,13 @@
+model,term,HR,ci_low,ci_high,p
+M2_age_adjusted,subtype_HER2+ [0-36 mo],5.9205,2.4272,14.4418,0.0001
+M2_age_adjusted,subtype_Triple negative [0-36 mo],4.3432,1.7805,10.5945,0.0012
+M2_age_adjusted,subtype_HER2+ [36-59 mo],17.5011,6.089,50.3013,0.0
+M2_age_adjusted,subtype_Triple negative [36-59 mo],18.7825,6.7138,52.5456,0.0
+M2_age_adjusted,subtype_HER2+ [month 60],2.4696,1.3228,4.6106,0.0045
+M2_age_adjusted,subtype_Triple negative [month 60],5.8785,3.7593,9.1924,0.0
+M3_fully_adjusted,subtype_HER2+ [0-36 mo],3.4216,1.3995,8.3656,0.007
+M3_fully_adjusted,subtype_Triple negative [0-36 mo],1.993,0.8096,4.9059,0.1335
+M3_fully_adjusted,subtype_HER2+ [36-59 mo],10.0325,3.4699,29.0074,0.0
+M3_fully_adjusted,subtype_Triple negative [36-59 mo],6.9679,2.473,19.6323,0.0002
+M3_fully_adjusted,subtype_HER2+ [month 60],1.6817,0.8913,3.173,0.1086
+M3_fully_adjusted,subtype_Triple negative [month 60],1.7356,1.0751,2.8019,0.0241

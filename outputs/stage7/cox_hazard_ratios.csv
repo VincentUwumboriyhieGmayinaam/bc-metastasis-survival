@@ -1,0 +1,16 @@
+model,term,HR,ci_low,ci_high,p
+M1_crude,subtype_HER2+,4.8672,3.3113,7.1542,0.0
+M1_crude,subtype_Triple negative,5.6242,3.9377,8.033,0.0
+M2_age_adjusted,subtype_HER2+,5.263,3.5645,7.771,0.0
+M2_age_adjusted,subtype_Triple negative,6.4928,4.5319,9.3022,0.0
+M2_age_adjusted,age,1.0349,1.0248,1.045,0.0
+M3_fully_adjusted,subtype_HER2+,3.0875,2.059,4.6298,0.0
+M3_fully_adjusted,subtype_Triple negative,2.2691,1.5437,3.3352,0.0
+M3_fully_adjusted,stage_grp_III,7.9768,4.9568,12.8367,0.0
+M3_fully_adjusted,node_grp_N2,2.2295,1.5093,3.2932,0.0001
+M3_fully_adjusted,node_grp_N3,2.0895,1.3808,3.1618,0.0005
+M3_fully_adjusted,histology_grp_Non-IDC,0.8583,0.5752,1.2806,0.4541
+M3_fully_adjusted,ethnicity_Ewe,0.8984,0.6042,1.3359,0.5966
+M3_fully_adjusted,ethnicity_Ga/Adangbe,0.9862,0.7044,1.3809,0.9357
+M3_fully_adjusted,ethnicity_Other,0.8486,0.5755,1.2513,0.4074
+M3_fully_adjusted,age,1.0206,1.0107,1.0306,0.0

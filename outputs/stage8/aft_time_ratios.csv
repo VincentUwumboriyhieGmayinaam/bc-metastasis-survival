@@ -1,0 +1,37 @@
+model,distribution,data,term,time_ratio,ci_low,ci_high,p
+M2_age_adjusted,Weibull,right-censored,subtype_HER2+,0.7402,0.6804,0.8052,0.0
+M2_age_adjusted,Weibull,right-censored,subtype_Triple negative,0.721,0.6664,0.7801,0.0
+M2_age_adjusted,Log-normal,right-censored,subtype_HER2+,0.6529,0.5842,0.7297,0.0
+M2_age_adjusted,Log-normal,right-censored,subtype_Triple negative,0.634,0.5721,0.7025,0.0
+M2_age_adjusted,Log-logistic,right-censored,subtype_HER2+,0.7058,0.6418,0.7761,0.0
+M2_age_adjusted,Log-logistic,right-censored,subtype_Triple negative,0.6898,0.6324,0.7524,0.0
+M3_fully_adjusted,Weibull,right-censored,subtype_HER2+,0.8127,0.744,0.8878,0.0
+M3_fully_adjusted,Weibull,right-censored,subtype_Triple negative,0.8685,0.7985,0.9445,0.001
+M3_fully_adjusted,Log-normal,right-censored,subtype_HER2+,0.745,0.6618,0.8386,0.0
+M3_fully_adjusted,Log-normal,right-censored,subtype_Triple negative,0.801,0.7124,0.9007,0.0002
+M3_fully_adjusted,Log-logistic,right-censored,subtype_HER2+,0.7711,0.6941,0.8567,0.0
+M3_fully_adjusted,Log-logistic,right-censored,subtype_Triple negative,0.8228,0.7428,0.9114,0.0002
+M2_age_adjusted,Weibull,"interval-censored (54,60]",subtype_HER2+,0.7424,0.6827,0.8075,0.0
+M2_age_adjusted,Weibull,"interval-censored (54,60]",subtype_Triple negative,0.714,0.6604,0.7721,0.0
+M2_age_adjusted,Log-normal,"interval-censored (54,60]",subtype_HER2+,0.6616,0.5929,0.7382,0.0
+M2_age_adjusted,Log-normal,"interval-censored (54,60]",subtype_Triple negative,0.6385,0.5772,0.7063,0.0
+M2_age_adjusted,Log-logistic,"interval-censored (54,60]",subtype_HER2+,0.7132,0.6497,0.783,0.0
+M2_age_adjusted,Log-logistic,"interval-censored (54,60]",subtype_Triple negative,0.6918,0.6355,0.7531,0.0
+M3_fully_adjusted,Weibull,"interval-censored (54,60]",subtype_HER2+,0.8308,0.7631,0.9046,0.0
+M3_fully_adjusted,Weibull,"interval-censored (54,60]",subtype_Triple negative,0.8802,0.8121,0.9539,0.0019
+M3_fully_adjusted,Log-normal,"interval-censored (54,60]",subtype_HER2+,0.7613,0.6786,0.8539,0.0
+M3_fully_adjusted,Log-normal,"interval-censored (54,60]",subtype_Triple negative,0.8155,0.7278,0.9138,0.0004
+M3_fully_adjusted,Log-logistic,"interval-censored (54,60]",subtype_HER2+,0.79,0.7143,0.8737,0.0
+M3_fully_adjusted,Log-logistic,"interval-censored (54,60]",subtype_Triple negative,0.839,0.761,0.9251,0.0004
+M2_age_adjusted,Weibull,"interval-censored (48,60]",subtype_HER2+,0.7402,0.6794,0.8065,0.0
+M2_age_adjusted,Weibull,"interval-censored (48,60]",subtype_Triple negative,0.7029,0.6491,0.7611,0.0
+M2_age_adjusted,Log-normal,"interval-censored (48,60]",subtype_HER2+,0.669,0.6,0.746,0.0
+M2_age_adjusted,Log-normal,"interval-censored (48,60]",subtype_Triple negative,0.641,0.5799,0.7085,0.0
+M2_age_adjusted,Log-logistic,"interval-censored (48,60]",subtype_HER2+,0.7162,0.6522,0.7864,0.0
+M2_age_adjusted,Log-logistic,"interval-censored (48,60]",subtype_Triple negative,0.6875,0.6317,0.7483,0.0
+M3_fully_adjusted,Weibull,"interval-censored (48,60]",subtype_HER2+,0.847,0.7781,0.9221,0.0001
+M3_fully_adjusted,Weibull,"interval-censored (48,60]",subtype_Triple negative,0.8898,0.8213,0.964,0.0043
+M3_fully_adjusted,Log-normal,"interval-censored (48,60]",subtype_HER2+,0.7789,0.6962,0.8713,0.0
+M3_fully_adjusted,Log-normal,"interval-censored (48,60]",subtype_Triple negative,0.8306,0.7432,0.9283,0.0011
+M3_fully_adjusted,Log-logistic,"interval-censored (48,60]",subtype_HER2+,0.8105,0.7353,0.8933,0.0
+M3_fully_adjusted,Log-logistic,"interval-censored (48,60]",subtype_Triple negative,0.8548,0.7778,0.9393,0.0011

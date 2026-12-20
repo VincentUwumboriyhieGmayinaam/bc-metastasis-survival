@@ -1,0 +1,7 @@
+contrast,rmst_months,ci_low,ci_high,p
+HR+/HER2-,58.42,57.372,59.468,
+HER2+,49.217,46.706,51.727,
+Triple negative,51.478,49.69,53.265,
+HER2+ minus HR+/HER2-,-9.203,-11.924,-6.483,0.0
+Triple negative minus HR+/HER2-,-6.942,-9.014,-4.87,0.0
+Triple negative minus HER2+,2.261,-0.82,5.343,0.15

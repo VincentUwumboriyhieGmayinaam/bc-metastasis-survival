@@ -1,0 +1,14 @@
+step,check,result,decision,reason
+9.1,"Does censoring depend on covariates? (Cox model for censoring, M3 covariates)","LR test p=1.76e-70; 149 patients censored before month 60, 126 at month 60",Report Harrell's C and Uno's C side by side; treat Uno's C as primary,"Harrell's C depends on the censoring pattern; Uno's IPCW C is less affected (it assumes censoring independent of covariates, so neither is perfect)"
+9.2,Evaluation time 12 months,events <= t: 2; at risk > t: 496,Skip,Need >= 20 events before and >= 20 at risk after
+9.2,Evaluation time 24 months,events <= t: 15; at risk > t: 473,Skip,Need >= 20 events before and >= 20 at risk after
+9.2,Evaluation time 36 months,events <= t: 56; at risk > t: 375,Use,Need >= 20 events before and >= 20 at risk after
+9.2,Evaluation time 48 months,events <= t: 99; at risk > t: 269,Use,Need >= 20 events before and >= 20 at risk after
+9.2,Evaluation time 59 months,events <= t: 128; at risk > t: 221,Use,Need >= 20 events before and >= 20 at risk after
+9.2,"Horizon for IPCW metrics (Uno's C, AUC, Brier)",Censoring KM reaches 0 at month 60 (all remaining patients censored there),Truncate follow-up at 59.5 months for IPCW metrics only,IPCW weights 1/G(t) are undefined where G(t) = 0; all evaluation times are <= 59
+9.5,"Bootstrap optimism correction (B=200, 5.6 min)",Harrell_C: 0.857 -> 0.849; Uno_C_tau59: 0.826 -> 0.815; AUC_36: 0.821 -> 0.811; AUC_48: 0.853 -> 0.842; AUC_59: 0.865 -> 0.852; IBS_24_59: 0.103 -> 0.108; calibration_slope: 1.000 -> 0.938,Little optimism: M3 is not overfitted,Corrected slope >= 0.9 and C optimism < 0.02 are conventional thresholds
+9.3,Integrated Brier score (24-59 months) vs null (KM) model,null 0.1353; M1 0.1210; M2 0.1117; M3 0.1085,Report IBS with the null reference,IBS is only interpretable relative to the null model
+9.3,Added discrimination M1_crude -> M2_age_adjusted (corrected Uno's C),0.660 -> 0.754 (+0.094),Reported,How much the extra covariates add beyond subtype
+9.3,Added discrimination M2_age_adjusted -> M3_fully_adjusted (corrected Uno's C),0.754 -> 0.815 (+0.061),Reported,How much the extra covariates add beyond subtype
+9.4,Calibration of M3 at 36 months (risk quintiles),max |pred - obs| = 0.042; 4/5 predictions inside the KM 95% CI,Well calibrated,Predicted vs observed metastasis-free probability by quintile of predicted risk
+9.4,Calibration of M3 at 59 months (risk quintiles),max |pred - obs| = 0.110; 4/5 predictions inside the KM 95% CI,Well calibrated,Predicted vs observed metastasis-free probability by quintile of predicted risk

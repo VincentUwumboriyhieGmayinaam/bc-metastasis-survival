@@ -1,0 +1,36 @@
+{
+  "events": 223,
+  "max_parameters_at_EPV10": 22,
+  "reference_levels": {
+    "subtype": "HR+/HER2-",
+    "stage_grp": "0-II",
+    "node_grp": "N0-1",
+    "histology_grp": "IDC",
+    "ethnicity": "Akan"
+  },
+  "models": {
+    "M1_crude": [
+      "subtype"
+    ],
+    "M2_age_adjusted": [
+      "subtype",
+      "age"
+    ],
+    "M3_fully_adjusted": [
+      "subtype",
+      "age",
+      "stage_grp",
+      "node_grp",
+      "histology_grp",
+      "ethnicity"
+    ]
+  },
+  "excluded_from_models": {
+    "grade": "determined by subtype",
+    "brca1": "determined by subtype",
+    "tumor_size_mm": "identical to stage",
+    "postmenopausal": "collinear with age (sensitivity only)",
+    "recurrent, hospitalization": "timing unknown",
+    "death": "post-outcome"
+  }
+}

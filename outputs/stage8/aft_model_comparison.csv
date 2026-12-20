@@ -1,0 +1,19 @@
+model,distribution,data,loglik,AIC,n_params,delta_AIC
+M2_age_adjusted,Weibull,right-censored,-1017.69,2045.38,5,0.0
+M2_age_adjusted,Log-normal,right-censored,-1056.18,2122.36,5,76.99
+M2_age_adjusted,Log-logistic,right-censored,-1038.83,2087.67,5,42.29
+M3_fully_adjusted,Weibull,right-censored,-945.73,1915.47,12,0.0
+M3_fully_adjusted,Log-normal,right-censored,-980.45,1984.89,12,69.43
+M3_fully_adjusted,Log-logistic,right-censored,-970.26,1964.52,12,49.06
+M2_age_adjusted,Weibull,"interval-censored (54,60]",-846.73,1703.46,5,0.0
+M2_age_adjusted,Log-normal,"interval-censored (54,60]",-882.58,1775.17,5,71.7
+M2_age_adjusted,Log-logistic,"interval-censored (54,60]",-865.02,1740.05,5,36.58
+M3_fully_adjusted,Weibull,"interval-censored (54,60]",-762.73,1549.47,12,0.0
+M3_fully_adjusted,Log-normal,"interval-censored (54,60]",-800.76,1625.53,12,76.06
+M3_fully_adjusted,Log-logistic,"interval-censored (54,60]",-788.58,1601.16,12,51.7
+M2_age_adjusted,Weibull,"interval-censored (48,60]",-783.98,1577.96,5,0.0
+M2_age_adjusted,Log-normal,"interval-censored (48,60]",-814.98,1639.95,5,61.99
+M2_age_adjusted,Log-logistic,"interval-censored (48,60]",-798.32,1606.65,5,28.68
+M3_fully_adjusted,Weibull,"interval-censored (48,60]",-686.72,1397.44,12,0.0
+M3_fully_adjusted,Log-normal,"interval-censored (48,60]",-725.89,1475.79,12,78.35
+M3_fully_adjusted,Log-logistic,"interval-censored (48,60]",-711.83,1447.66,12,50.22

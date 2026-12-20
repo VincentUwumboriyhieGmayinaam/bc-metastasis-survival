@@ -1,0 +1,4 @@
+subtype,HR_M3,M3_low,M3_high,n,events
+HR+/HER2+,4.344,2.718,6.943,115,61
+HR-/HER2+,2.748,0.78,9.679,8,4
+Triple negative,3.069,1.953,4.825,200,113

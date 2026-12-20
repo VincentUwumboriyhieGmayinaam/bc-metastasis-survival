@@ -1,0 +1,7 @@
+test,p
+"CIF equality, permutation (Gray-type), 3 groups",0.0004997501249375312
+"CIF equality, permutation: HR+/HER2- vs HER2+",0.0004997501249375312
+"CIF equality, permutation: HR+/HER2- vs Triple negative",0.0004997501249375312
+"CIF equality, permutation: HER2+ vs Triple negative",0.23388305847076463
+Cause-specific log-rank: metastasis,2.7595143788336366e-24
+Cause-specific log-rank: competing death,0.0003438333707275772

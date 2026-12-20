@@ -1,0 +1,18 @@
+step,variable,n_affected,change,reason
+0,-,0,CONFIG: exclude_stage_iv=True; exclude_age_under_18=False; drop_identical_profiles=False; subtype_reference=HR+/HER2-,Analyst decisions for this run
+2.1,id,40,Assigned new IDs 519-558,Rows had no ID; assumed distinct patients (flag_no_original_id = 1)
+2.1,flag_identical_profile,18,Flagged (kept),Identical on all variables except ID; excluded in a sensitivity analysis
+2.2,event_metastasis,281,"1 = Metastasis, 0 = No spread (censored)",PRIMARY outcome
+2.2,event_cr,40,0 censored / 1 metastasis / 2 other-cause death,SENSITIVITY outcome: competingr says these died of other diseases
+2.2,death,283,Kept as descriptive only,Death follows metastasis (post-outcome): never a predictor
+2.3,subtype,25,Re-derived from ER/PR/HER2 (HR+ = ER+ or PR+),Recorded msubtype contradicted the receptors; 'Her2 Negative' was mislabelled
+2.3,subtype,8,HR-/HER2+ merged with HR+/HER2+ into 'HER2+' (subtype),Too few patients for a separate group; the 4-group version is kept as subtype4
+2.4,grade,179,'Grade1' etc. -> integer 1/2/3,Inconsistent labels
+2.4,tumor_size_mm,155,'201-50 mm' -> '21-50'; ordered,Typo
+2.4,brca1,240,'Braca 1 traces' -> brca1 = 1,Misspelling
+2.4,histology,102,7 types -> IDC / ILC / Other invasive / In situ,"Sparse categories (TCB n=2, LCIS n=8)"
+2.4,binary variables,558,"Yes/No -> 1/0 (postmenopausal, recurrent, hospitalization); ethnicity reference = Akan",Model-ready coding
+2.5,flag_age_check,7,Flagged (kept),"Age 13, 15 and 97 (x5): verify"
+2.5,flag_clinical_inconsistency,9,Flagged (kept),Stage 0 / in-situ disease with metastasis: verify
+2.6,"start, agecat, fuptime, metastasis, competingr, status, er, pr, her2, tumorsize, genetics, typeofbc, lymphnode, menopause",14,Dropped (replaced by recoded variables; 'start' constant),Avoid duplicate columns
+2.7,eligibility,60,Excluded: Stage IV at diagnosis (already metastatic),Inclusion criteria

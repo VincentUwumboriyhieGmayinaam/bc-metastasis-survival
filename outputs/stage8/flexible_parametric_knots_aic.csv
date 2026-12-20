@@ -1,0 +1,16 @@
+"data","knots","AIC"
+"right-censored",0,1915.46584727795
+"right-censored",1,1896.98025444968
+"right-censored",2,1872.16731934962
+"right-censored",3,1841.4906202191
+"right-censored",4,1809.94601268443
+"interval-censored (54,60]",0,1549.46684124394
+"interval-censored (54,60]",1,1526.58179892712
+"interval-censored (54,60]",2,NA
+"interval-censored (54,60]",3,NA
+"interval-censored (54,60]",4,NA
+"interval-censored (48,60]",0,1397.4412307121
+"interval-censored (48,60]",1,1373.91396575381
+"interval-censored (48,60]",2,1347.14237108267
+"interval-censored (48,60]",3,NA
+"interval-censored (48,60]",4,NA

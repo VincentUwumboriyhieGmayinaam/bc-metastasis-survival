@@ -1,0 +1,10 @@
+distribution,subtype,mean_abs_dev_1_59,max_abs_dev_1_59,S60_model,S60_KM
+Weibull,HR+/HER2-,0.0308,0.1934,0.7266,0.6942
+Weibull,HER2+,0.0467,0.1593,0.2785,0.255
+Weibull,Triple negative,0.0406,0.244,0.2705,0.0886
+Log-normal,HR+/HER2-,0.0319,0.1789,0.7454,0.6942
+Log-normal,HER2+,0.0345,0.1294,0.3296,0.255
+Log-normal,Triple negative,0.043,0.1524,0.3736,0.0886
+Log-logistic,HR+/HER2-,0.0281,0.1742,0.7473,0.6942
+Log-logistic,HER2+,0.0403,0.14,0.3066,0.255
+Log-logistic,Triple negative,0.0349,0.176,0.3461,0.0886

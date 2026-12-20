@@ -1,0 +1,18 @@
+Measure,HR+/HER2−,HER2+,Triple negative
+"Women, n",175,123,200
+"Metastasis events (any record), n",45,65,113
+"Classified as distant metastasisᵃ, n",35,48,102
+"Classified as other-cause deathᵃ, n",10,17,11
+"Events recorded at month 60, n (%)",35 (77.8),14 (21.5),46 (40.7)
+Person-years,790.5,445.3,742.2
+Incidence rate per 100 person-years [95% CI]ᵇ,"5.7 [4.2, 7.6]","14.6 [11.3, 18.6]","15.2 [12.6, 18.3]"
+"Cumulative incidence (1 − KM), % [95% CI]",,,
+At 36 months,"3.6 [1.6, 7.9]","22.0 [15.4, 30.8]","13.4 [9.3, 19.2]"
+At 48 months,"4.9 [2.5, 9.6]","40.1 [31.1, 50.6]","30.6 [24.0, 38.5]"
+At 59 monthsᶜ,"6.3 [3.4, 11.4]","53.5 [43.4, 64.3]","45.9 [37.8, 54.8]"
+"Cumulative incidence accounting for competing death (Aalen–Johansen), % [95% CI]ᵈ",,,
+At 36 months,"1.2 [0.0, 3.1]","16.7 [10.1, 23.9]","11.9 [7.3, 16.6]"
+At 59 monthsᶜ,"2.6 [0.6, 5.1]","34.9 [25.9, 44.1]","39.6 [31.2, 47.7]"
+"Median metastasis-free time, months [95% CI]",Not reached,"55 [48, 60]","60 [55, 60]"
+"RMST over 60 months, months [95% CI]ᵉ","58.4 [57.4, 59.5]","49.2 [46.7, 51.7]","51.5 [49.7, 53.3]"
+"RMST difference vs HR+/HER2−, months [95% CI]",Reference,"−9.2 [−11.9, −6.5]","−6.9 [−9.0, −4.9]"

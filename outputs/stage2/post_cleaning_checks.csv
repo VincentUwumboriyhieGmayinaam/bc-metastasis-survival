@@ -1,0 +1,9 @@
+check,result,detail
+IDs unique and complete,PASS,
+No missing values in analysis variables,PASS,0 missing
+time_months > 0,PASS,
+event_metastasis is 0/1,PASS,
+Subtype consistent with receptors,PASS,
+No stage IV in cohort,PASS,
+No label typos left,PASS,
+Every subtype has >= 10 events,PASS,HR+/HER2-: 45/175; HER2+: 65/123; Triple negative: 113/200

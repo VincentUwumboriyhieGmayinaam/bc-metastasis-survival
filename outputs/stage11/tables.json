@@ -1,0 +1,1046 @@
+{
+ "table1_baseline": {
+  "number": 1,
+  "title": "Baseline Characteristics of 498 Women With Stage 0–III Breast Cancer, by Receptor-Defined Subtype",
+  "columns": [
+   "Characteristic",
+   "Overall (n = 498)",
+   "HR+/HER2− (n = 175)",
+   "HER2+ (n = 123)",
+   "Triple negative (n = 200)",
+   "Test statistic",
+   "p",
+   "Effect size"
+  ],
+  "rows": [
+   [
+    "Age at diagnosis, years, Mdn (IQR)",
+    "49 (39–58)",
+    "50 (40–57)",
+    "53 (42–64)",
+    "47 (38–57)",
+    "H(2) = 10.71",
+    ".005",
+    "ε² = .02"
+   ],
+   [
+    "Postmenopausal, n (%)",
+    "326 (65.5)",
+    "119 (68.0)",
+    "91 (74.0)",
+    "116 (58.0)",
+    "χ²(2) = 9.37",
+    ".009",
+    "V = .14"
+   ],
+   [
+    "Ethnicity, n (%)",
+    "",
+    "",
+    "",
+    "",
+    "χ²(6) = 9.00",
+    ".174",
+    "V = .10"
+   ],
+   [
+    "Akan",
+    "182 (36.5)",
+    "66 (37.7)",
+    "49 (39.8)",
+    "67 (33.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Ewe",
+    "95 (19.1)",
+    "38 (21.7)",
+    "27 (22.0)",
+    "30 (15.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Ga/Adangbe",
+    "118 (23.7)",
+    "36 (20.6)",
+    "23 (18.7)",
+    "59 (29.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Other",
+    "103 (20.7)",
+    "35 (20.0)",
+    "24 (19.5)",
+    "44 (22.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "AJCC stage at diagnosis, n (%)ᵇ",
+    "",
+    "",
+    "",
+    "",
+    "χ²(6) = 80.50",
+    "< .001",
+    "V = .28"
+   ],
+   [
+    "Stage 0",
+    "31 (6.2)",
+    "22 (12.6)",
+    "6 (4.9)",
+    "3 (1.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Stage I",
+    "101 (20.3)",
+    "60 (34.3)",
+    "22 (17.9)",
+    "19 (9.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Stage II",
+    "155 (31.1)",
+    "56 (32.0)",
+    "40 (32.5)",
+    "59 (29.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Stage III",
+    "211 (42.4)",
+    "37 (21.1)",
+    "55 (44.7)",
+    "119 (59.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Lymph node category, n (%)",
+    "",
+    "",
+    "",
+    "",
+    "χ²(6) = 15.08",
+    ".020",
+    "V = .12"
+   ],
+   [
+    "N0",
+    "84 (16.9)",
+    "36 (20.6)",
+    "22 (17.9)",
+    "26 (13.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "N1",
+    "201 (40.4)",
+    "80 (45.7)",
+    "38 (30.9)",
+    "83 (41.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "N2",
+    "129 (25.9)",
+    "39 (22.3)",
+    "34 (27.6)",
+    "56 (28.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "N3",
+    "84 (16.9)",
+    "20 (11.4)",
+    "29 (23.6)",
+    "35 (17.5)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Histological type, n (%)",
+    "",
+    "",
+    "",
+    "",
+    "χ²(6) = 7.56",
+    ".272",
+    "V = .09"
+   ],
+   [
+    "Invasive ductal",
+    "370 (74.3)",
+    "125 (71.4)",
+    "87 (70.7)",
+    "158 (79.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Invasive lobular",
+    "30 (6.0)",
+    "14 (8.0)",
+    "10 (8.1)",
+    "6 (3.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Other invasive",
+    "68 (13.7)",
+    "24 (13.7)",
+    "20 (16.3)",
+    "24 (12.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "In situᶜ",
+    "30 (6.0)",
+    "12 (6.9)",
+    "6 (4.9)",
+    "12 (6.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Histological grade, n (%)",
+    "",
+    "",
+    "",
+    "",
+    "Not testedᵃ",
+    "",
+    ""
+   ],
+   [
+    "Grade 1",
+    "170 (34.1)",
+    "170 (97.1)",
+    "0 (0.0)",
+    "0 (0.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Grade 2",
+    "115 (23.1)",
+    "1 (0.6)",
+    "114 (92.7)",
+    "0 (0.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Grade 3",
+    "213 (42.8)",
+    "4 (2.3)",
+    "9 (7.3)",
+    "200 (100.0)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "BRCA1 trace recorded, n (%)",
+    "197 (39.6)",
+    "4 (2.3)",
+    "2 (1.6)",
+    "191 (95.5)",
+    "Not testedᵃ",
+    "",
+    ""
+   ],
+   [
+    "Observed follow-up, months, Mdn (IQR)",
+    "53 (37–60)",
+    "60 (60–60)",
+    "42 (34–60)",
+    "44 (35–60)",
+    "H(2) = 81.98",
+    "< .001",
+    "ε² = .16"
+   ],
+   [
+    "Person-years at risk",
+    "1,978",
+    "790",
+    "445",
+    "742",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "note": "Values are n (%) unless stated otherwise; percentages are column percentages. Continuous variables were non-normal (Shapiro–Wilk p < .05) and were compared with the Kruskal–Wallis test; categorical variables with Pearson’s χ² test (Monte Carlo p with 5,000 permutations where > 20% of expected counts were < 5). Effect sizes are ε² (Kruskal–Wallis) and Cramér’s V (χ²). HR = hormone receptor (oestrogen and/or progesterone receptor positive); HER2 = human epidermal growth factor receptor 2; IQR = interquartile range; AJCC = American Joint Committee on Cancer. ᵃNot tested because the variable is almost completely determined by subtype in these data (Cramér’s V = .96 for grade and .94 for BRCA1), so a test would restate the subtype definition. ᵇRecorded tumour-size category coincided exactly with stage (Cramér’s V = 1.00) and is therefore not shown separately. Women with stage IV disease at diagnosis (n = 60) were excluded because they had metastasis at baseline. ᶜSeven women recorded as stage 0 or in situ had a subsequent metastasis recorded; these records were retained, flagged and excluded in a sensitivity analysis (Table 7).",
+  "widths": null,
+  "bold_rows": [
+   2,
+   7,
+   12,
+   17,
+   22
+  ],
+  "indent_rows": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25
+  ]
+ },
+ "table2_incidence": {
+  "number": 2,
+  "title": "Occurrence of Metastasis Over 60 Months of Follow-Up, by Receptor-Defined Subtype",
+  "columns": [
+   "Measure",
+   "HR+/HER2−",
+   "HER2+",
+   "Triple negative"
+  ],
+  "rows": [
+   [
+    "Women, n",
+    "175",
+    "123",
+    "200"
+   ],
+   [
+    "Metastasis events (any record), n",
+    "45",
+    "65",
+    "113"
+   ],
+   [
+    "Classified as distant metastasisᵃ, n",
+    "35",
+    "48",
+    "102"
+   ],
+   [
+    "Classified as other-cause deathᵃ, n",
+    "10",
+    "17",
+    "11"
+   ],
+   [
+    "Events recorded at month 60, n (%)",
+    "35 (77.8)",
+    "14 (21.5)",
+    "46 (40.7)"
+   ],
+   [
+    "Person-years",
+    "790.5",
+    "445.3",
+    "742.2"
+   ],
+   [
+    "Incidence rate per 100 person-years [95% CI]ᵇ",
+    "5.7 [4.2, 7.6]",
+    "14.6 [11.3, 18.6]",
+    "15.2 [12.6, 18.3]"
+   ],
+   [
+    "Cumulative incidence (1 − KM), % [95% CI]",
+    "",
+    "",
+    ""
+   ],
+   [
+    "At 36 months",
+    "3.6 [1.6, 7.9]",
+    "22.0 [15.4, 30.8]",
+    "13.4 [9.3, 19.2]"
+   ],
+   [
+    "At 48 months",
+    "4.9 [2.5, 9.6]",
+    "40.1 [31.1, 50.6]",
+    "30.6 [24.0, 38.5]"
+   ],
+   [
+    "At 59 monthsᶜ",
+    "6.3 [3.4, 11.4]",
+    "53.5 [43.4, 64.3]",
+    "45.9 [37.8, 54.8]"
+   ],
+   [
+    "Cumulative incidence accounting for competing death (Aalen–Johansen), % [95% CI]ᵈ",
+    "",
+    "",
+    ""
+   ],
+   [
+    "At 36 months",
+    "1.2 [0.0, 3.1]",
+    "16.7 [10.1, 23.9]",
+    "11.9 [7.3, 16.6]"
+   ],
+   [
+    "At 59 monthsᶜ",
+    "2.6 [0.6, 5.1]",
+    "34.9 [25.9, 44.1]",
+    "39.6 [31.2, 47.7]"
+   ],
+   [
+    "Median metastasis-free time, months [95% CI]",
+    "Not reached",
+    "55 [48, 60]",
+    "60 [55, 60]"
+   ],
+   [
+    "RMST over 60 months, months [95% CI]ᵉ",
+    "58.4 [57.4, 59.5]",
+    "49.2 [46.7, 51.7]",
+    "51.5 [49.7, 53.3]"
+   ],
+   [
+    "RMST difference vs HR+/HER2−, months [95% CI]",
+    "Reference",
+    "−9.2 [−11.9, −6.5]",
+    "−6.9 [−9.0, −4.9]"
+   ]
+  ],
+  "note": "Overall log-rank test: χ²(2) = 110.06, p < .001; HER2+ vs triple negative: χ²(1) = 0.01, p = .922 (Holm-adjusted). Equality of the Aalen–Johansen cumulative incidence curves (permutation test, 2,000 permutations): p < .001 across the three groups; HER2+ vs triple negative p = .234. KM = Kaplan–Meier; RMST = restricted mean survival (metastasis-free) time; CI = confidence interval. ᵃFrom the dataset’s competing-risk variable; the primary outcome counts every recorded metastasis event. ᵇExact Poisson CI. ᶜReported at 59 months because 95 of 223 events (42.6%) were recorded at exactly 60 months, the end of scheduled follow-up (see Figure 4). ᵈBootstrap percentile CI (1,000 resamples); estimates agreed with R cmprsk::cuminc to five decimals. ᵉExact area under the KM curve with Greenwood-type variance, validated against 2,000 bootstrap resamples.",
+  "widths": null,
+  "bold_rows": [],
+  "indent_rows": []
+ },
+ "table3_hazard_ratios": {
+  "number": 3,
+  "title": "Unadjusted and Adjusted Hazard Ratios for Metastasis From the Grouped-Time Proportional Hazards Model",
+  "columns": [
+   "Variable",
+   "Events/n",
+   "Unadjusted HR [95% CI]",
+   "p",
+   "Adjusted HR [95% CI]ᵃ",
+   "p"
+  ],
+  "rows": [
+   [
+    "Subtype",
+    "",
+    "",
+    "< .001",
+    "",
+    "< .001"
+   ],
+   [
+    "HR+/HER2−",
+    "45/175",
+    "1.00 (reference)",
+    "",
+    "1.00 (reference)",
+    ""
+   ],
+   [
+    "HER2+",
+    "65/123",
+    "5.02 [3.36, 7.49]",
+    "< .001",
+    "4.23 [2.66, 6.71]",
+    "< .001"
+   ],
+   [
+    "Triple negative",
+    "113/200",
+    "5.91 [4.13, 8.46]",
+    "< .001",
+    "3.06 [1.95, 4.81]",
+    "< .001"
+   ],
+   [
+    "Age at diagnosis, per 10 years",
+    "223/498",
+    "1.32 [1.20, 1.45]",
+    "< .001",
+    "1.29 [1.15, 1.44]",
+    "< .001"
+   ],
+   [
+    "AJCC stage",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "0–II",
+    "28/287",
+    "1.00 (reference)",
+    "",
+    "1.00 (reference)",
+    ""
+   ],
+   [
+    "III",
+    "195/211",
+    "16.92 [11.17, 25.63]",
+    "< .001",
+    "9.41 [5.79, 15.30]",
+    "< .001"
+   ],
+   [
+    "Lymph node category",
+    "",
+    "",
+    "< .001",
+    "",
+    "< .001"
+   ],
+   [
+    "N0–N1",
+    "46/285",
+    "1.00 (reference)",
+    "",
+    "1.00 (reference)",
+    ""
+   ],
+   [
+    "N2",
+    "102/129",
+    "6.50 [4.55, 9.28]",
+    "< .001",
+    "2.96 [1.92, 4.54]",
+    "< .001"
+   ],
+   [
+    "N3",
+    "75/84",
+    "8.63 [5.90, 12.62]",
+    "< .001",
+    "2.58 [1.63, 4.09]",
+    "< .001"
+   ],
+   [
+    "Histological type",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Invasive ductal",
+    "192/370",
+    "1.00 (reference)",
+    "",
+    "1.00 (reference)",
+    ""
+   ],
+   [
+    "Other (non-ductal)",
+    "31/128",
+    "0.52 [0.36, 0.77]",
+    "< .001",
+    "0.83 [0.53, 1.30]",
+    ".412"
+   ],
+   [
+    "Ethnicity",
+    "",
+    "",
+    ".233",
+    "",
+    ".773"
+   ],
+   [
+    "Akan",
+    "96/182",
+    "1.00 (reference)",
+    "",
+    "1.00 (reference)",
+    ""
+   ],
+   [
+    "Ewe",
+    "35/95",
+    "0.73 [0.49, 1.07]",
+    ".109",
+    "0.87 [0.56, 1.36]",
+    ".547"
+   ],
+   [
+    "Ga/Adangbe",
+    "55/118",
+    "0.85 [0.61, 1.19]",
+    ".354",
+    "0.96 [0.66, 1.40]",
+    ".831"
+   ],
+   [
+    "Other",
+    "37/103",
+    "0.72 [0.49, 1.05]",
+    ".091",
+    "0.80 [0.52, 1.25]",
+    ".330"
+   ]
+  ],
+  "note": "N = 498 women, 223 metastasis events, 1,978 person-years. HRs were estimated with a grouped-time (discrete-time complementary log–log) proportional hazards model fitted to person-months, with the baseline hazard modelled in 6-month bands and a separate parameter for month 60. This model was chosen because 95 events were tied at month 60 and recorded times are whole months, which made the Efron and Breslow approximations of the Cox likelihood unreliable (Supplementary Table S1). p values on header rows are joint Wald tests for the variable. The joint test for subtype in the adjusted model was χ²(2) = 38.28, p < .001. Age-adjusted subtype HRs (model M2) were 5.52 [3.67, 8.28] for HER2+ and 6.99 [4.82, 10.15] for triple negative. HR = hazard ratio; CI = confidence interval. ᵃMutually adjusted for every variable in the table (model M3; 10 regression parameters, 22 events per parameter). Grade, BRCA1 and tumour size were not entered because they were determined by subtype or stage (Table 1). Associations are not causal effects.",
+  "widths": null,
+  "bold_rows": [
+   0,
+   4,
+   5,
+   8,
+   12,
+   15
+  ],
+  "indent_rows": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   9,
+   10,
+   11,
+   13,
+   14,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "table4_competing_risks": {
+  "number": 4,
+  "title": "Cause-Specific and Subdistribution Hazard Ratios for Distant Metastasis and Other-Cause Death, by Subtype",
+  "columns": [
+   "Model and outcome",
+   "HER2+ HR [95% CI]",
+   "p",
+   "Triple negative HR [95% CI]",
+   "p"
+  ],
+  "rows": [
+   [
+    "Unadjusted",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Cause-specific hazard: distant metastasis",
+    "4.90 [3.15, 7.61]",
+    "< .001",
+    "6.92 [4.66, 10.27]",
+    "< .001"
+   ],
+   [
+    "Subdistribution hazard (Fine–Gray): distant metastasis",
+    "3.63 [2.42, 5.45]",
+    "< .001",
+    "6.00 [4.13, 8.71]",
+    "< .001"
+   ],
+   [
+    "Cause-specific hazard: other-cause death",
+    "4.17 [1.89, 9.20]",
+    "< .001",
+    "1.60 [0.67, 3.79]",
+    ".289"
+   ],
+   [
+    "Adjusted for age",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Cause-specific hazard: distant metastasis",
+    "5.01 [3.22, 7.80]",
+    "< .001",
+    "7.13 [4.79, 10.61]",
+    "< .001"
+   ],
+   [
+    "Subdistribution hazard (Fine–Gray): distant metastasis",
+    "3.78 [2.56, 5.57]",
+    "< .001",
+    "5.99 [4.19, 8.56]",
+    "< .001"
+   ],
+   [
+    "Cause-specific hazard: other-cause death",
+    "6.55 [2.70, 15.93]",
+    "< .001",
+    "4.60 [1.76, 12.03]",
+    ".002"
+   ]
+  ],
+  "note": "Reference group: HR+/HER2−. In these models, distant metastasis (n = 185) and other-cause death without metastasis (n = 38) were treated as competing events, using the dataset’s competing-risk classification. Cause-specific hazard ratios describe the rate of each event among women still free of both events (aetiological question); subdistribution hazard ratios describe differences in the cumulative incidence of metastasis (prognostic question). Fine–Gray models were fitted by the weighted counting-process expansion and matched R survival::finegray and cmprsk::crr (largest HR difference 0.002). Gray’s test for equality of cumulative incidence: metastasis p < .001; other-cause death p = .004. HR = hazard ratio; CI = confidence interval.",
+  "widths": null,
+  "bold_rows": [
+   0,
+   4
+  ],
+  "indent_rows": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ]
+ },
+ "table5_time_varying": {
+  "number": 5,
+  "title": "Period-Specific Hazard Ratios for Metastasis by Subtype (Reference: HR+/HER2−)",
+  "columns": [
+   "Period",
+   "Events (HR+/HER2− / HER2+ / TN)",
+   "Model",
+   "HER2+ HR [95% CI]",
+   "p",
+   "Triple negative HR [95% CI]",
+   "p"
+  ],
+  "rows": [
+   [
+    "Months 0–36",
+    "6 / 25 / 25",
+    "Age-adjusted",
+    "5.88 [2.41, 14.33]",
+    "< .001",
+    "4.35 [1.78, 10.60]",
+    ".001"
+   ],
+   [
+    "",
+    "",
+    "Fully adjusted",
+    "3.32 [1.36, 8.12]",
+    ".008",
+    "2.03 [0.83, 5.02]",
+    ".123"
+   ],
+   [
+    "Months 37–59",
+    "4 / 26 / 42",
+    "Age-adjusted",
+    "18.06 [6.28, 51.89]",
+    "< .001",
+    "19.17 [6.85, 53.62]",
+    "< .001"
+   ],
+   [
+    "",
+    "",
+    "Fully adjusted",
+    "10.26 [3.54, 29.73]",
+    "< .001",
+    "7.13 [2.53, 20.13]",
+    "< .001"
+   ],
+   [
+    "Month 60",
+    "35 / 14 / 46",
+    "Age-adjusted",
+    "2.50 [1.32, 4.74]",
+    ".005",
+    "6.85 [4.20, 11.17]",
+    "< .001"
+   ],
+   [
+    "",
+    "",
+    "Fully adjusted",
+    "2.22 [0.99, 4.97]",
+    ".052",
+    "2.87 [1.45, 5.67]",
+    ".003"
+   ]
+  ],
+  "note": "Estimates from grouped-time proportional hazards models with a subtype × period interaction. Likelihood-ratio test of the interaction (4 df): age-adjusted model χ²(4) = 18.14, p = .001; fully adjusted model χ²(4) = 6.74, p = .151. Fully adjusted models add stage, nodal category, histology and ethnicity. Month 60 is shown separately because events at the final scheduled assessment are detected rather than incident in that month. In Royston–Parmar models with a time-varying subtype term, proportional hazards was not rejected (p = .89, .055 and .50 under three ways of handling month-60 events). TN = triple negative; HR = hazard ratio; CI = confidence interval.",
+  "widths": null,
+  "bold_rows": [],
+  "indent_rows": []
+ },
+ "table6_performance": {
+  "number": 6,
+  "title": "Discrimination, Overall Accuracy and Calibration of the Grouped-Time Models",
+  "columns": [
+   "Metric",
+   "M1: Subtype only",
+   "M2: + Age",
+   "M3: + Stage, nodes, histology, ethnicity"
+  ],
+  "rows": [
+   [
+    "Harrell’s C",
+    "0.666 (0.671)",
+    "0.752 (0.754)",
+    "0.849 (0.857)"
+   ],
+   [
+    "Uno’s C (τ = 59 months)",
+    "0.660 (0.666)",
+    "0.754 (0.758)",
+    "0.815 (0.826)"
+   ],
+   [
+    "Time-dependent AUC, 36 months",
+    "0.604 (0.610)",
+    "0.718 (0.721)",
+    "0.811 (0.821)"
+   ],
+   [
+    "Time-dependent AUC, 48 months",
+    "0.694 (0.701)",
+    "0.813 (0.817)",
+    "0.842 (0.853)"
+   ],
+   [
+    "Time-dependent AUC, 59 months",
+    "0.749 (0.756)",
+    "0.858 (0.861)",
+    "0.852 (0.865)"
+   ],
+   [
+    "Integrated Brier score, 24–59 monthsᵃ",
+    "0.121 (0.119)",
+    "0.112 (0.110)",
+    "0.108 (0.103)"
+   ],
+   [
+    "Calibration slopeᵇ",
+    "0.991 (1.000)",
+    "0.990 (1.000)",
+    "0.938 (1.000)"
+   ]
+  ],
+  "note": "Values are optimism-corrected estimates (Harrell bootstrap, 200 resamples, all resamples converged), with apparent estimates in parentheses. Inverse-probability-of-censoring weighted metrics were truncated at 59.5 months because the censoring distribution reaches zero at 60 months. ᵃLower is better; Kaplan–Meier (null) model = 0.135. ᵇIdeal value 1; values below 1 indicate predictions that are slightly too extreme. AUC = area under the receiver operating characteristic curve. The models were built to estimate associations, not to guide individual decisions; these metrics show how much of the variation in timing of metastasis the measured characteristics capture, and would need external validation before any clinical use.",
+  "widths": null,
+  "bold_rows": [],
+  "indent_rows": []
+ },
+ "table7_sensitivity": {
+  "number": 7,
+  "title": "Sensitivity of the Adjusted Subtype Hazard Ratios to Analytic Decisions",
+  "columns": [
+   "Scenario",
+   "n",
+   "Events",
+   "HER2+ HR [95% CI]",
+   "Triple negative HR [95% CI]",
+   "Conclusion"
+  ],
+  "rows": [
+   [
+    "S0 Primary analysis",
+    "498",
+    "223",
+    "4.23 [2.66, 6.71]",
+    "3.06 [1.95, 4.81]",
+    "—"
+   ],
+   [
+    "S1 Stage IV at diagnosis included",
+    "558",
+    "281",
+    "4.07 [2.66, 6.25]",
+    "3.06 [2.04, 4.59]",
+    "Unchanged"
+   ],
+   [
+    "S2 40 records without original ID excluded",
+    "462",
+    "197",
+    "4.71 [2.83, 7.83]",
+    "3.23 [1.98, 5.28]",
+    "Unchanged"
+   ],
+   [
+    "S3 One of each identical-profile pair dropped",
+    "488",
+    "219",
+    "4.18 [2.63, 6.65]",
+    "3.07 [1.95, 4.83]",
+    "Unchanged"
+   ],
+   [
+    "S4 Implausible ages and clinical inconsistencies excluded",
+    "485",
+    "211",
+    "4.37 [2.68, 7.12]",
+    "3.11 [1.94, 4.97]",
+    "Unchanged"
+   ],
+   [
+    "S5 In situ histology excluded",
+    "468",
+    "219",
+    "4.20 [2.62, 6.73]",
+    "3.03 [1.92, 4.79]",
+    "Unchanged"
+   ],
+   [
+    "S6 Other-cause deaths censored (cause-specific)",
+    "498",
+    "185",
+    "4.12 [2.48, 6.86]",
+    "3.00 [1.86, 4.83]",
+    "Unchanged"
+   ],
+   [
+    "S7 Month-60 events censored",
+    "498",
+    "128",
+    "6.99 [3.49, 14.00]",
+    "5.01 [2.50, 10.03]",
+    "Same direction; larger"
+   ],
+   [
+    "S8 Menopausal status in place of age",
+    "498",
+    "223",
+    "4.10 [2.58, 6.51]",
+    "2.73 [1.74, 4.28]",
+    "Unchanged"
+   ],
+   [
+    "S9 Subtype as originally recorded",
+    "498",
+    "223",
+    "4.36 [2.72, 6.97]",
+    "3.10 [1.98, 4.87]",
+    "Unchanged"
+   ]
+  ],
+  "note": "All scenarios refit the primary grouped-time model with the full adjustment set (model M3); reference group HR+/HER2−. Pre-specified rule: a scenario changes the conclusion if a 95% CI includes 1 (direction) or a hazard ratio differs from the primary estimate by more than 25% (magnitude). No scenario changed the direction. Only S7 exceeded the magnitude threshold, and in the direction of a stronger association. With the original four-group classification, HR+/HER2+ HR = 4.34 [2.72, 6.94] and HR−/HER2+ HR = 2.75 [0.78, 9.68] (4 events in 8 women). HR = hazard ratio; CI = confidence interval.",
+  "widths": null,
+  "bold_rows": [],
+  "indent_rows": []
+ },
+ "tableS1_estimators": {
+  "number": "S1",
+  "title": "Adjusted Subtype Hazard Ratios (Model M3) Under Alternative Estimators and Treatments of Month-60 Events",
+  "columns": [
+   "Estimator",
+   "Month-60 events",
+   "HER2+ HR [95% CI]",
+   "Triple negative HR [95% CI]"
+  ],
+  "rows": [
+   [
+    "Cox, Efron ties",
+    "times exact",
+    "3.09 [2.06, 4.63]",
+    "2.27 [1.54, 3.33]"
+   ],
+   [
+    "Grouped-time PH (cloglog)",
+    "times grouped by month",
+    "4.23 [2.66, 6.71]",
+    "3.06 [1.95, 4.81]"
+   ],
+   [
+    "Cox, Breslow ties (R)",
+    "times exact",
+    "2.86",
+    "2.07"
+   ],
+   [
+    "Cox, exact (discrete) likelihood (R)ᵃ",
+    "times exact",
+    "5.05",
+    "3.74"
+   ],
+   [
+    "Weibull (PH form)",
+    "right-censored",
+    "2.53 [1.70, 3.76]",
+    "1.88 [1.29, 2.74]"
+   ],
+   [
+    "Weibull (PH form)",
+    "interval-censored (54, 60]",
+    "2.39 [1.60, 3.57]",
+    "1.82 [1.25, 2.66]"
+   ],
+   [
+    "Weibull (PH form)",
+    "interval-censored (48, 60]",
+    "2.24 [1.48, 3.38]",
+    "1.76 [1.20, 2.60]"
+   ],
+   [
+    "Royston–Parmar (4 knots)",
+    "right-censored",
+    "3.02 [2.02, 4.52]",
+    "2.17 [1.48, 3.19]"
+   ],
+   [
+    "Royston–Parmar (1 knot)",
+    "interval-censored (54, 60]",
+    "2.56 [1.71, 3.84]",
+    "1.92 [1.31, 2.81]"
+   ],
+   [
+    "Royston–Parmar (2 knots)",
+    "interval-censored (48, 60]",
+    "2.62 [1.70, 4.05]",
+    "2.04 [1.35, 3.08]"
+   ]
+  ],
+  "note": "The grouped-time model (in bold) is the primary estimator. Breslow and exact estimates are from R survival::coxph (point estimates shown). ᵃThe exact partial likelihood treats tied times as truly simultaneous and estimates a conditional odds ratio, which exceeds the hazard ratio when events are common within a month. Weibull and flexible parametric models smooth the baseline hazard and cannot follow the step at month 60, which attenuates their hazard ratios. Interval-censored variants assume that month-60 events occurred in (54, 60] or (48, 60] months. Every 95% CI excluded 1.",
+  "widths": null,
+  "bold_rows": [
+   1
+  ],
+  "indent_rows": []
+ }
+}

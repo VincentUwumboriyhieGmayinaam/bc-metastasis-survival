@@ -1,0 +1,13 @@
+adjustment,model,term,HR,ci_low,ci_high,p
+crude,Cause-specific HR (metastasis),HER2+,4.896,3.1505,7.6084,0.0
+crude,Cause-specific HR (metastasis),Triple negative,6.9196,4.6608,10.2731,0.0
+crude,Cause-specific HR (competing death),HER2+,4.1713,1.8911,9.2008,0.0004
+crude,Cause-specific HR (competing death),Triple negative,1.5962,0.672,3.7917,0.2894
+crude,Fine-Gray subdistribution HR (metastasis),HER2+,3.6307,2.4167,5.4546,0.0
+crude,Fine-Gray subdistribution HR (metastasis),Triple negative,5.9975,4.1311,8.7072,0.0
+age-adjusted,Cause-specific HR (metastasis),HER2+,5.0109,3.2182,7.8022,0.0
+age-adjusted,Cause-specific HR (metastasis),Triple negative,7.1296,4.7923,10.6069,0.0
+age-adjusted,Cause-specific HR (competing death),HER2+,6.5525,2.6953,15.9296,0.0
+age-adjusted,Cause-specific HR (competing death),Triple negative,4.5953,1.7557,12.0272,0.0019
+age-adjusted,Fine-Gray subdistribution HR (metastasis),HER2+,3.7781,2.5639,5.5673,0.0
+age-adjusted,Fine-Gray subdistribution HR (metastasis),Triple negative,5.9888,4.1891,8.5616,0.0

@@ -1,0 +1,21 @@
+scenario,concern,n,events,subtype,HR_M3,M3_low,M3_high,HR_M2,M2_low,M2_high,RMST59_diff,log_ratio_vs_primary,CI_excludes_1,changes_conclusion
+S0 Primary analysis,-,498,223,HER2+,4.227,2.661,6.715,5.517,3.675,8.284,-8.731,0.0,True,False
+S0 Primary analysis,-,498,223,Triple negative,3.062,1.95,4.811,6.995,4.819,10.154,-6.547,0.0,True,False
+S1 Include stage IV at diagnosis,Stage 2 exclusion,558,281,HER2+,4.074,2.656,6.249,4.911,3.37,7.158,-9.044,-0.037,True,False
+S1 Include stage IV at diagnosis,Stage 2 exclusion,558,281,Triple negative,3.064,2.045,4.593,6.753,4.834,9.434,-7.866,0.001,True,False
+S2 Exclude 40 rows without original ID,Stage 1/6: appended block,462,197,HER2+,4.71,2.835,7.826,5.706,3.676,8.856,-8.512,0.108,True,False
+S2 Exclude 40 rows without original ID,Stage 1/6: appended block,462,197,Triple negative,3.234,1.98,5.284,7.556,5.082,11.235,-6.989,0.055,True,False
+S3 Drop one of each identical-profile pair,Stage 1: possible double entry,488,219,HER2+,4.179,2.628,6.646,5.347,3.555,8.041,-8.663,-0.011,True,False
+S3 Drop one of each identical-profile pair,Stage 1: possible double entry,488,219,Triple negative,3.069,1.951,4.828,6.73,4.619,9.807,-6.639,0.002,True,False
+S4 Exclude implausible age / clinical inconsistencies,Stage 1 flags,485,211,HER2+,4.37,2.682,7.121,5.824,3.804,8.916,-8.364,0.033,True,False
+S4 Exclude implausible age / clinical inconsistencies,Stage 1 flags,485,211,Triple negative,3.106,1.941,4.969,7.512,5.093,11.079,-6.709,0.014,True,False
+S5 Exclude in-situ histology,Non-invasive disease,468,219,HER2+,4.203,2.625,6.728,5.626,3.723,8.501,-8.515,-0.006,True,False
+S5 Exclude in-situ histology,Non-invasive disease,468,219,Triple negative,3.034,1.922,4.79,6.902,4.737,10.057,-6.609,-0.009,True,False
+S6 Competing deaths censored (cause-specific),Stage 6: other-cause deaths,498,185,HER2+,4.121,2.477,6.855,5.164,3.278,8.135,-6.718,-0.025,True,False
+S6 Competing deaths censored (cause-specific),Stage 6: other-cause deaths,498,185,Triple negative,2.996,1.861,4.825,7.562,5.051,11.321,-6.59,-0.022,True,False
+S7 Month-60 events censored (follow-up ends at 59),Stage 3/7/8: heaped events,498,128,HER2+,6.985,3.486,13.996,10.822,5.468,21.418,-8.731,0.502,True,True
+S7 Month-60 events censored (follow-up ends at 59),Stage 3/7/8: heaped events,498,128,Triple negative,5.006,2.499,10.027,10.252,5.246,20.038,-6.547,0.491,True,True
+S8 Menopause instead of age,Stage 4: age/menopause,498,223,HER2+,4.097,2.58,6.506,5.123,3.43,7.652,-8.731,-0.031,True,False
+S8 Menopause instead of age,Stage 4: age/menopause,498,223,Triple negative,2.729,1.743,4.275,6.23,4.33,8.965,-6.547,-0.115,True,False
+S9 Recorded msubtype (before re-derivation),Stage 2: subtype re-derivation,498,223,HER2+,4.356,2.722,6.972,5.527,3.646,8.379,-9.16,0.03,True,False
+S9 Recorded msubtype (before re-derivation),Stage 2: subtype re-derivation,498,223,Triple negative,3.102,1.976,4.871,6.641,4.585,9.62,-6.193,0.013,True,False

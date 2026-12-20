@@ -1,0 +1,23 @@
+,dtype,n_missing,pct_missing,n_unique,values_or_range
+age,int64,0,0.0,68,13 - 97
+agecat,object,0,0.0,2,13-50=305; Above 50=253
+status,object,0,0.0,2,Death=283; Survival=275
+recurrent,object,0,0.0,2,No=510; Yes=48
+fuptime,int64,0,0.0,49,6 - 60
+competingr,object,0,0.0,3,Censored=277; Event=241; death due to other diseases=40
+her2,object,0,0.0,2,Negative=429; Positive=129
+er,object,0,0.0,2,Positive=305; Negative=253
+pr,object,0,0.0,2,Positive=295; Negative=263
+msubtype,object,0,0.0,4,Triple negative=240; Luminal-A=179; Luminal-B=121; Her2 Negative=18
+grade,object,0,0.0,3,Grade 3=258; Grade1=179; Grade 2=121
+typeofbc,object,0,0.0,7,IDC=424; IBC=40; ILC=32; MBC=27; DCIS=25; LCIS=8; TCB=2
+stage,int64,0,0.0,5,3=211; 2=155; 1=101; 4=60; 0=31
+metastasis,object,0,0.0,2,Metastasis=281; No spread=277
+lymphnode,int64,0,0.0,4,1=214; 2=158; 3=102; 0=84
+menopause,object,0,0.0,2,Yes=364; No=194
+ethnicity,object,0,0.0,4,Akan=217; Ga/Adangbe=131; Other=111; Ewe=99
+hospitalization,object,0,0.0,2,No=464; Yes=94
+tumorsize,object,0,0.0,5,51-60 mm=211; 201-50 mm=155; 11-20 mm=101; Above 60 mm=60; 5-10 mm=31
+genetics,object,0,0.0,2,No traces=318; Braca 1 traces=240
+start,int64,0,0.0,1,0=558
+id,float64,40,7.2,518,1.0 - 518.0

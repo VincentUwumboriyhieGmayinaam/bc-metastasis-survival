@@ -1,0 +1,16 @@
+step,check,result,decision,reason
+3.1,Missing values (all variables),0 missing cells,"Complete-case analysis; no imputation, no MCAR test needed",Nothing is missing
+3.2,age: normality (Shapiro-Wilk by subtype),"HR+/HER2-: p=0.000216, HER2+: p=0.0964, Triple negative: p=0.0147; Levene p=0.222",Kruskal-Wallis; summarise as median [IQR],Normality rejected in >= 1 group
+3.3,postmenopausal: expected cell counts,min expected = 42.5; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,ethnicity: expected cell counts,min expected = 23.5; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,stage: expected cell counts,min expected = 7.7; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,tumor_size_mm: expected cell counts,min expected = 7.7; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,node_cat: expected cell counts,min expected = 20.7; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,grade: aliasing with subtype,Deterministic (Stage 1),No test reported,A p-value would only restate the definition
+3.3,histology: expected cell counts,min expected = 7.4; 0% of cells < 5,Chi-square,Cochran's rule met
+3.3,brca1: aliasing with subtype,Deterministic (Stage 1),No test reported,A p-value would only restate the definition
+3.2,time_months: normality (Shapiro-Wilk by subtype),"HR+/HER2-: p=5.19e-21, HER2+: p=1.62e-06, Triple negative: p=1.95e-09; Levene p=7.22e-10",Kruskal-Wallis; summarise as median [IQR],Normality rejected in >= 1 group
+3.3,event_metastasis: expected cell counts,min expected = 55.1; 0% of cells < 5,Chi-square,Cochran's rule met
+3.4,Median follow-up method,Reverse Kaplan-Meier,Median potential follow-up = 60 months,"Unbiased by early events, unlike median observed time"
+3.4,Events recorded at exactly 60 months (administrative end),95 of 223 events (43%),FLAG for Stage 5/7: heaped event times at the end of follow-up,May be events detected at the final visit (interval censoring) or a coding artefact; affects hazard shape late in follow-up
+3.5,Sparse cells (< 10 events or < 10 non-events per level),stage=0 (3/31); stage=1 (2/101); tumor_size_mm=5-10 (3/31); tumor_size_mm=11-20 (2/101); node_cat=0 (0/84); node_cat=3 (75/84); histology=ILC (9/30); histology=In situ (4/30),Carry to Stage 4: collapse or exclude these levels before modelling,Sparse levels give unstable hazard ratios

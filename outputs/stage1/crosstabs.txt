@@ -1,0 +1,82 @@
+
+=== metastasis x competingr ===
+competingr  Censored  Event  death due to other diseases  All
+metastasis                                                   
+Metastasis         0    241                           40  281
+No spread        277      0                            0  277
+All              277    241                           40  558
+
+=== status x metastasis ===
+metastasis  Metastasis  No spread  All
+status                                
+Death              278          5  283
+Survival             3        272  275
+All                281        277  558
+
+=== msubtype x her2 ===
+her2             Negative  Positive  All
+msubtype                                
+Her2 Negative          11         7   18
+Luminal-A             179         0  179
+Luminal-B               1       120  121
+Triple negative       238         2  240
+All                   429       129  558
+
+=== msubtype x grade ===
+grade            Grade 2  Grade 3  Grade1  All
+msubtype                                      
+Her2 Negative          0       18       0   18
+Luminal-A              0        0     179  179
+Luminal-B            121        0       0  121
+Triple negative        0      240       0  240
+All                  121      258     179  558
+
+=== msubtype x genetics ===
+genetics         Braca 1 traces  No traces  All
+msubtype                                       
+Her2 Negative                 0         18   18
+Luminal-A                     0        179  179
+Luminal-B                     0        121  121
+Triple negative             240          0  240
+All                         240        318  558
+
+=== stage x tumorsize ===
+tumorsize  11-20 mm  201-50 mm  5-10 mm  51-60 mm  Above 60 mm  All
+stage                                                              
+0                 0          0       31         0            0   31
+1               101          0        0         0            0  101
+2                 0        155        0         0            0  155
+3                 0          0        0       211            0  211
+4                 0          0        0         0           60   60
+All             101        155       31       211           60  558
+
+=== stage x metastasis ===
+metastasis  Metastasis  No spread  All
+stage                                 
+0                    3         28   31
+1                    2         99  101
+2                   23        132  155
+3                  195         16  211
+4                   58          2   60
+All                281        277  558
+
+=== typeofbc x metastasis ===
+metastasis  Metastasis  No spread  All
+typeofbc                              
+DCIS                 3         22   25
+IBC                 10         30   40
+IDC                245        179  424
+ILC                 11         21   32
+LCIS                 3          5    8
+MBC                  9         18   27
+TCB                  0          2    2
+All                281        277  558
+
+=== recorded msubtype x receptor-derived subtype ===
+derived          HR+/HER2+  HR+/HER2-  HR-/HER2+  Triple negative  All
+msubtype                                                              
+Her2 Negative            0          0          7               11   18
+Luminal-A                0        179          0                0  179
+Luminal-B              120          1          0                0  121
+Triple negative          1          4          1              234  240
+All                    121        184          8              245  558

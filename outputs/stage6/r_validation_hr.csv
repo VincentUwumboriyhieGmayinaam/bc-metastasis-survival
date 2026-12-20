@@ -1,0 +1,17 @@
+"adjustment","model","ties","term","HR","lo","hi"
+"crude","Fine-Gray (finegray+coxph)","efron","subtypeHER2+",3.63260570287501,2.36797394905757,5.572622197897
+"crude","Fine-Gray (finegray+coxph)","efron","subtypeTriple negative",5.99933898099189,4.1881105178062,8.59386782078092
+"crude","Cause-specific Cox","efron","subtypeHER2+",4.8959755250878,3.15053396625486,7.60841704898468
+"crude","Cause-specific Cox","efron","subtypeTriple negative",6.9196176593202,4.66080787148112,10.2731350168185
+"crude","Fine-Gray (finegray+coxph)","breslow","subtypeHER2+",3.43027208862383,2.32360075388446,5.0640225444585
+"crude","Fine-Gray (finegray+coxph)","breslow","subtypeTriple negative",4.90914615379888,3.55748822985128,6.77436280944935
+"crude","Cause-specific Cox","breslow","subtypeHER2+",4.28542326228981,2.76161288999616,6.6500459218961
+"crude","Cause-specific Cox","breslow","subtypeTriple negative",5.26864805399852,3.57518639680308,7.76425317061065
+"age-adjusted","Fine-Gray (finegray+coxph)","efron","subtypeHER2+",3.77913409755957,2.43390654142087,5.86787301989004
+"age-adjusted","Fine-Gray (finegray+coxph)","efron","subtypeTriple negative",5.98999839072188,4.17830964689144,8.58722396209782
+"age-adjusted","Cause-specific Cox","efron","subtypeHER2+",5.01091452065998,3.21821054354625,7.80224413337863
+"age-adjusted","Cause-specific Cox","efron","subtypeTriple negative",7.1296238320893,4.79230044653963,10.6069176075552
+"age-adjusted","Fine-Gray (finegray+coxph)","breslow","subtypeHER2+",3.49478508242215,2.35209752643479,5.19260899476101
+"age-adjusted","Fine-Gray (finegray+coxph)","breslow","subtypeTriple negative",4.84127454959965,3.5087812035603,6.67979503561501
+"age-adjusted","Cause-specific Cox","breslow","subtypeHER2+",4.38048197186915,2.81812347903091,6.80900693268032
+"age-adjusted","Cause-specific Cox","breslow","subtypeTriple negative",5.46461073763579,3.69655525009477,8.07832387007302

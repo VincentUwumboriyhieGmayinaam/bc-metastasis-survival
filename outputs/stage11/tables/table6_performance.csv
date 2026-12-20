@@ -1,0 +1,8 @@
+Metric,M1: Subtype only,M2: + Age,"M3: + Stage, nodes, histology, ethnicity"
+Harrell’s C,0.666 (0.671),0.752 (0.754),0.849 (0.857)
+Uno’s C (τ = 59 months),0.660 (0.666),0.754 (0.758),0.815 (0.826)
+"Time-dependent AUC, 36 months",0.604 (0.610),0.718 (0.721),0.811 (0.821)
+"Time-dependent AUC, 48 months",0.694 (0.701),0.813 (0.817),0.842 (0.853)
+"Time-dependent AUC, 59 months",0.749 (0.756),0.858 (0.861),0.852 (0.865)
+"Integrated Brier score, 24–59 monthsᵃ",0.121 (0.119),0.112 (0.110),0.108 (0.103)
+Calibration slopeᵇ,0.991 (1.000),0.990 (1.000),0.938 (1.000)
