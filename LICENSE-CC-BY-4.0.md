@@ -1,6 +1,6 @@
 # Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2026 VincentUwumboriyhieGmayinaam
+Copyright (c) 2026 Vincent Uwumboriyhie Gmayinaam
 
 The manuscript, figures, tables, checklists and other non-code outputs in this
 repository (everything under `outputs/`) are licensed under the Creative Commons
